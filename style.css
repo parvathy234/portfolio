@@ -1,0 +1,22 @@
+header{
+    background-color: rgb(153, 45, 45);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body
+ 
+/* section */
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgb(153, 45, 45);
+    
+}
+h1. h2. h3 {
+
+}
